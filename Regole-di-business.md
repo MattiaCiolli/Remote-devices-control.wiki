@@ -15,7 +15,7 @@ In caso di richieste contemporanee da parte di un utente a dispositivi different
 # Regola 3
 In caso di più richieste contemporanee ad un singolo dispositivo, metterle in una coda anziché eseguirle contemporaneamente.
 
-**Sorgente:** politiche dovuta ai limiti hardware dei dipositivi.
+**Sorgente:** politiche dovuta ai limiti hardware dei dispositivi.
 
 **Modificabilità:** bassa
 
