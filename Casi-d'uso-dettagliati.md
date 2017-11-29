@@ -1,4 +1,5 @@
 #Caso d'uso UC1: Richiedi info
+
 **Portata:** Applicazione
 
 **Livello:** Obiettivo utente
