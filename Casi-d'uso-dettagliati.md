@@ -24,9 +24,9 @@ Tutti i punti vengono ripetuti per ogni dispositivo selezionato dall'addetto.
 **Flussi alternativi:**
 
 2.a. Il dispositivo selezionato è inesistente.
-2.a.1. SYSTEM  notifica all'addetto che il dispositivo selezionato è inesistente.
+  2.a.1. SYSTEM  notifica all'addetto che il dispositivo selezionato è inesistente.
 
 2.b. L'informazione richiesta non può essere ottenuta dal dispositivo
-2.b.1. SYSTEM  notifica all'addetto che non può ottenere l'informazione richiesta dal dispositivo selezionato.
+  2.b.1. SYSTEM  notifica all'addetto che non può ottenere l'informazione richiesta dal dispositivo selezionato.
 
 **Frequenza di ripetizione:** L'intero caso d'uso viene eseguito molteplici volte al giorno.
